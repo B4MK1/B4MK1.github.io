@@ -15,3 +15,18 @@ Written from scratch with plain HTML and CSS; no template used. Layout inspired 
 ## Contributing
 Issues and pull requests about the site's layout, accessibility, or bugs are welcome.
 
+## Run locally
+
+Clone the repository and open `index.html` in a browser, or run a local server:
+
+```bash
+python3 -m http.server
+```
+
+Then visit http://localhost:8000.
+
+## Edit
+
+- Page content is in `index.html` (one `<section>` per part).
+- Styles are in `style.css`.
+- Pushing to `main` redeploys the site automatically through `.github/workflows/pages.yml`.
